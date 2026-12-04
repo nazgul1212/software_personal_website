@@ -83,5 +83,7 @@ I18N.register("tr", {
   "act.marathon.text": "Kazakistan'ın en büyük spor etkinliklerinden birinde organizatörlere koşuculara ve misafirlere destek olmada yardım ettim.",
   "act.usa.title": "Satış danışmanı, hediyelik eşya butiği (ABD)",
   "act.usa.meta": "Yurt dışı iş deneyimi",
-  "act.usa.text": "Her gün müşterilerle İngilizce iletişim kurdum; bu, iletişim becerilerimi ve özgüvenimi geliştirdi."
+  "act.usa.text": "Her gün müşterilerle İngilizce iletişim kurdum; bu, iletişim becerilerimi ve özgüvenimi geliştirdi.",
+  "home.learningLabel": "Şu anda öğreniyorum:",
+  "home.learningText": "İspanyolca ve Spring Boot"
 });

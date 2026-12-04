@@ -223,6 +223,24 @@ img { max-width: 100%; height: auto; display: block; }
   animation: pop-in .7s cubic-bezier(.2,.8,.2,1) both;
 }
 
+.learning {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: .35rem .9rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: .95rem;
+}
+.learning strong { color: var(--accent); font-weight: 600; }
+.learning-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 1.8s ease-in-out infinite;
+}
+@keyframes pulse { 50% { opacity: .3; transform: scale(.7); } }
+
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-block;

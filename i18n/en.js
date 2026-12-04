@@ -83,5 +83,7 @@ I18N.register("en", {
   "act.marathon.text": "Helped the organisers support runners and guests at one of the biggest sports events in Kazakhstan.",
   "act.usa.title": "Sales associate, souvenir boutique (USA)",
   "act.usa.meta": "Work experience abroad",
-  "act.usa.text": "Worked with customers every day in English, which improved my communication skills and confidence."
+  "act.usa.text": "Worked with customers every day in English, which improved my communication skills and confidence.",
+  "home.learningLabel": "Currently learning:",
+  "home.learningText": "Spanish and Spring Boot"
 });
