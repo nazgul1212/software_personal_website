@@ -332,4 +332,5 @@ a.card:hover, .card:hover {
   .nav-list a[aria-current="page"] { border-bottom-color: var(--accent); }
   .hero { grid-template-columns: 1.6fr 1fr; padding-block: var(--space-6); }
   .cards { grid-template-columns: repeat(3, 1fr); }
+  .cards-2 { grid-template-columns: repeat(2, 1fr); }
 }
