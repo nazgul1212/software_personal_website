@@ -113,4 +113,6 @@ no server-side storage.
 |---|---|---|
 | System font stack | OS fonts | n/a |
 | Inline SVG icons (written by hand) | own work | MIT (this repo) |
+| Portrait photo `assets/img/nazgul.jpg` | owner's own photo; cropped, EXIF/GPS stripped | all rights reserved |
+| Bear animation `assets/img/thanks-bear.mp4` | clip supplied by the owner; original text cropped out, re-encoded silent (88 KB) | **source/licence to be confirmed by owner** |
 _Any further reused asset must be added here before it is committed._

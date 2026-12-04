@@ -337,6 +337,32 @@ a.card:hover, .card:hover {
 .contact-list { list-style: none; padding: 0; display: grid; gap: var(--space-2); }
 .contact-list a { font-weight: 600; }
 
+/* ---------- Thanks-for-visiting animation ---------- */
+.thanks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-6) auto 0;
+  padding-inline: var(--space-3);
+  text-align: center;
+}
+.thanks-video {
+  width: 160px;
+  height: auto;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 0 0 6px var(--accent-soft);
+}
+.thanks-text {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin: 0;
+}
+.js .thanks .thanks-text { opacity: 0; transform: translateY(8px); transition: opacity .6s ease .2s, transform .6s ease .2s; }
+.js .thanks.is-visible .thanks-text { opacity: 1; transform: none; }
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: var(--space-6);
@@ -370,6 +396,7 @@ a.card:hover, .card:hover {
     transition-duration: .01ms !important;
   }
   .js .reveal { opacity: 1; transform: none; }
+  .js .thanks .thanks-text { opacity: 1; transform: none; }
 }
 
 /* ---------- Tablet ---------- */

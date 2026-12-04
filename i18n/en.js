@@ -94,5 +94,7 @@ I18N.register("en", {
   "act.lang.es": "Spanish",
   "act.lang.learning": "learning",
   "act.bookLabel": "Favorite book",
-  "act.bookNote": "My favorite Turkish novel, read in the original."
+  "act.bookNote": "My favorite Turkish novel, read in the original.",
+  "thanks.text": "Thanks for visiting!",
+  "thanks.alt": "Animated bear dancing happily"
 });
