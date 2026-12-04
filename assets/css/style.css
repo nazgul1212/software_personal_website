@@ -342,21 +342,20 @@ a.card:hover, .card:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-2);
-  margin: var(--space-6) auto 0;
-  padding-inline: var(--space-3);
+  gap: var(--space-1);
+  margin: 0 auto var(--space-3);
   text-align: center;
 }
-.thanks-video {
-  width: 160px;
+.thanks picture { display: block; line-height: 0; }
+.thanks-bear {
+  display: block;
+  width: 110px;
   height: auto;
-  border-radius: 24px;
-  background: #fff;
-  box-shadow: 0 0 0 6px var(--accent-soft);
 }
 .thanks-text {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
+  font-size: 1.1rem;
+  font-style: italic;
   color: var(--accent);
   margin: 0;
 }
@@ -372,6 +371,7 @@ a.card:hover, .card:hover {
   font-size: .9rem;
 }
 .site-footer p { margin: 0; }
+.site-footer .container { text-align: center; }
 
 .notfound { text-align: center; padding-block: var(--space-6); }
 
