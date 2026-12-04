@@ -30,7 +30,7 @@ I18N.register("tr", {
   "home.ctaEducation": "Eğitimim",
   "home.ctaProjects": "Projelerim",
   "home.greeting": "Merhaba, ben",
-  "home.monogramAlt": "NK baş harflerinden oluşan monogram",
+  "home.photoAlt": "Nazgul Khurshitova'nın portre fotoğrafı",
   "home.intro": "Almatı'daki Kazakistan-İngiliz Teknik Üniversitesi'nde (KBTU) Bilişim Sistemleri bölümünde 3. sınıf öğrencisiyim. Veriyi faydalı bilgiye dönüştürmeyi, Java ile kod yazmayı ve hem insan dillerini hem de programlama dillerini öğrenmeyi seviyorum.",
   "home.quickActivities": "Türkçe kitaplar, tatlı yapmak ve dil öğrenmek.",
   "home.quickEducation": "KBTU, Bilişim Sistemleri ve 99 Numaralı Okul-Gimnazyum.",

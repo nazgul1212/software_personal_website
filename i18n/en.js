@@ -30,7 +30,7 @@ I18N.register("en", {
   "home.ctaEducation": "My education",
   "home.ctaProjects": "My projects",
   "home.greeting": "Hello, I'm",
-  "home.monogramAlt": "Monogram with the initials NK",
+  "home.photoAlt": "Portrait photo of Nazgul Khurshitova",
   "home.intro": "Third-year Information Systems student at Kazakh-British Technical University (KBTU) in Almaty. I like turning data into useful insight, writing Java, and learning new languages, both human and programming ones.",
   "home.quickActivities": "Turkish books, baking sweets and learning languages.",
   "home.quickEducation": "KBTU, Information Systems, and School-Gymnasium No. 99.",
