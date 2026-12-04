@@ -85,5 +85,12 @@ I18N.register("tr", {
   "act.usa.meta": "Yurt dışı iş deneyimi",
   "act.usa.text": "Her gün müşterilerle İngilizce iletişim kurdum; bu, iletişim becerilerimi ve özgüvenimi geliştirdi.",
   "home.learningLabel": "Şu anda öğreniyorum:",
-  "home.learningText": "İspanyolca ve Spring Boot"
+  "home.learningText": "İspanyolca ve Spring Boot",
+  "act.langsTitle": "Konuştuğum diller",
+  "act.lang.tr": "Türkçe",
+  "act.lang.kk": "Kazakça",
+  "act.lang.en": "İngilizce",
+  "act.lang.ru": "Rusça",
+  "act.lang.es": "İspanyolca",
+  "act.lang.learning": "öğreniyorum"
 });

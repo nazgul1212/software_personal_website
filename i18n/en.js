@@ -85,5 +85,12 @@ I18N.register("en", {
   "act.usa.meta": "Work experience abroad",
   "act.usa.text": "Worked with customers every day in English, which improved my communication skills and confidence.",
   "home.learningLabel": "Currently learning:",
-  "home.learningText": "Spanish and Spring Boot"
+  "home.learningText": "Spanish and Spring Boot",
+  "act.langsTitle": "Languages I speak",
+  "act.lang.tr": "Turkish",
+  "act.lang.kk": "Kazakh",
+  "act.lang.en": "English",
+  "act.lang.ru": "Russian",
+  "act.lang.es": "Spanish",
+  "act.lang.learning": "learning"
 });

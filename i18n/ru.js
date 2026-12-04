@@ -85,5 +85,12 @@ I18N.register("ru", {
   "act.usa.meta": "Опыт работы за рубежом",
   "act.usa.text": "Каждый день общалась с покупателями на английском, что улучшило мои коммуникативные навыки и уверенность.",
   "home.learningLabel": "Сейчас изучаю:",
-  "home.learningText": "испанский язык и Spring Boot"
+  "home.learningText": "испанский язык и Spring Boot",
+  "act.langsTitle": "Языки, на которых я говорю",
+  "act.lang.tr": "Турецкий",
+  "act.lang.kk": "Казахский",
+  "act.lang.en": "Английский",
+  "act.lang.ru": "Русский",
+  "act.lang.es": "Испанский",
+  "act.lang.learning": "изучаю"
 });

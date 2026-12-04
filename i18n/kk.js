@@ -85,5 +85,12 @@ I18N.register("kk", {
   "act.usa.meta": "Шетелдегі жұмыс тәжірибесі",
   "act.usa.text": "Күн сайын сатып алушылармен ағылшын тілінде сөйлестім, бұл менің қарым-қатынас дағдыларым мен сенімділігімді арттырды.",
   "home.learningLabel": "Қазір үйреніп жүрмін:",
-  "home.learningText": "испан тілі және Spring Boot"
+  "home.learningText": "испан тілі және Spring Boot",
+  "act.langsTitle": "Мен білетін тілдер",
+  "act.lang.tr": "Түрік тілі",
+  "act.lang.kk": "Қазақ тілі",
+  "act.lang.en": "Ағылшын тілі",
+  "act.lang.ru": "Орыс тілі",
+  "act.lang.es": "Испан тілі",
+  "act.lang.learning": "үйреніп жүрмін"
 });
