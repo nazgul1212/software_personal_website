@@ -114,5 +114,5 @@ no server-side storage.
 | System font stack | OS fonts | n/a |
 | Inline SVG icons (written by hand) | own work | MIT (this repo) |
 | Portrait photo `assets/img/nazgul.jpg` | owner's own photo; cropped, EXIF/GPS stripped | all rights reserved |
-| Bear animation `assets/img/thanks-bear.mp4` | clip supplied by the owner; original text cropped out, re-encoded silent (88 KB) | **source/licence to be confirmed by owner** |
+| Bear animation `assets/img/thanks-bear.mp4` | TikTok clip saved by the owner (creator handle: _to be added_); original text cropped out, re-encoded silent (88 KB) | Not licensed to us — used as a small non-commercial decorative element with attribution; **copyright risk noted in docs/privacy.md**, replace with own animation if the creator objects |
 _Any further reused asset must be added here before it is committed._
