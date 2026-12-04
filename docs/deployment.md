@@ -38,4 +38,4 @@ zip -r release.zip index.html education.html activities.html projects.html \
 |---|---|
 | Public URL | https://nazgul-khurshitova.free.nf/ |
 | Final commit | _tbd_ |
-| Launch date | _tbd_ |
+| First deployment | 04.12.2026, 14:45 (UTC+5), uploaded via File Manager "Upload & Unzip" |
