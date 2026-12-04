@@ -74,7 +74,8 @@
     }
     function setPressed(on) { if (soundBtn) soundBtn.setAttribute("aria-pressed", on ? "true" : "false"); }
     function playSong() {
-      if (!audio) { audio = new Audio("assets/audio/thanks-bear.mp3"); audio.loop = true; audio.preload = "auto"; }
+      if (!audio) { audio = new Audio("assets/audio/thanks-bear.mp3"); audio.preload = "auto";
+        audio.addEventListener("ended", function () { setPressed(false); startedAt = performance.now() - (audio.duration - BEAT_OFFSET) * 1000; }); }
       var p = audio.play();
       setPressed(true);
       if (p && p.catch) p.catch(function () { setPressed(false); if (soundBtn) soundBtn.classList.add("nudge"); });
@@ -104,7 +105,7 @@
             if (soundBtn && !muted) playSong();
           } else {
             animate(false);
-            if (audio) audio.pause();
+            if (audio) { audio.pause(); if (audio.currentTime > audio.duration - 1.5) audio.currentTime = 0; }
           }
         });
       }, { threshold: 0.3 }).observe(thanks);
