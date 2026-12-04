@@ -1,0 +1,50 @@
+/* UI behaviour: mobile menu, theme toggle (FR-11), scroll-reveal animation. */
+(function () {
+  "use strict";
+
+  function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  /* ---- Theme: apply as early as possible to avoid a flash ---- */
+  var root = document.documentElement;
+  var stored = safeGet("theme");
+  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  if (stored === "dark" || (!stored && prefersDark)) root.setAttribute("data-theme", "dark");
+
+  document.addEventListener("DOMContentLoaded", function () {
+    /* ---- Mobile menu ---- */
+    var toggle = document.querySelector(".menu-toggle");
+    var nav = document.getElementById("site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && nav.classList.contains("is-open")) {
+          nav.classList.remove("is-open");
+          toggle.setAttribute("aria-expanded", "false");
+          toggle.focus();
+        }
+      });
+    }
+
+    /* ---- Theme toggle ---- */
+    var themeBtn = document.querySelector(".theme-toggle");
+    function syncThemeButton() {
+      if (!themeBtn) return;
+      var dark = root.getAttribute("data-theme") === "dark";
+      themeBtn.textContent = dark ? "☀" : "☾";
+      themeBtn.setAttribute("aria-pressed", String(dark));
+    }
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        var dark = root.getAttribute("data-theme") === "dark";
+        if (dark) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", "dark");
+        safeSet("theme", dark ? "light" : "dark");
+        syncThemeButton();
+      });
+      syncThemeButton();
+    }
+  });
+})();
