@@ -44,21 +44,17 @@
       targets.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
     }
 
-    /* ---- Thanks animation: play only while visible, never with reduced motion ---- */
+    /* ---- Thanks bear: fade the text in when the footer scrolls into view.
+       The bear is an animated WebP, so no autoplay rules apply; users who
+       prefer reduced motion get a still PNG through <picture>. ---- */
     var thanks = document.querySelector(".thanks");
-    var video = thanks && thanks.querySelector("video");
-    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (thanks && "IntersectionObserver" in window) {
-      new IntersectionObserver(function (entries) {
+      var tio = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            thanks.classList.add("is-visible");
-            if (video && !reduceMotion) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
-          } else if (video) {
-            video.pause();
-          }
+          if (entry.isIntersecting) { thanks.classList.add("is-visible"); tio.disconnect(); }
         });
-      }, { threshold: 0.4 }).observe(thanks);
+      }, { threshold: 0.3 });
+      tio.observe(thanks);
     } else if (thanks) {
       thanks.classList.add("is-visible");
     }
