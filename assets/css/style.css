@@ -346,12 +346,12 @@ a.card:hover, .card:hover {
   margin: 0 auto var(--space-3);
   text-align: center;
 }
-.thanks picture { display: block; line-height: 0; }
 .thanks-bear {
   display: block;
   width: 110px;
-  height: auto;
-  border: 0;
+  aspect-ratio: 160 / 140;
+  /* 70-frame sprite sheet (10 x 7); main.js steps through the frames */
+  background: url("../img/thanks-bear-sprite.png") 0 0 / 1000% 700% no-repeat;
 }
 .thanks-text {
   font-family: var(--font-serif);

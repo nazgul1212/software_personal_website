@@ -44,19 +44,28 @@
       targets.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
     }
 
-    /* ---- Thanks bear: fade the text in when the footer scrolls into view.
-       The bear is an animated PNG (APNG), so no autoplay rules apply; users who
-       prefer reduced motion get a still PNG through <picture>. ---- */
+    /* ---- Thanks bear: a 70-frame sprite sheet stepped by script at 10 fps.
+       A sprite is used instead of a video or animated image because Safari
+       pauses those when macOS "Reduce motion" is on, and the owner wants the
+       bear to keep moving. It only runs while the footer is on screen. ---- */
     var thanks = document.querySelector(".thanks");
+    var bear = thanks && thanks.querySelector(".thanks-bear");
+    var COLS = 10, ROWS = 7, FRAMES = 70, frame = 0, timer = null;
+    function step() {
+      var c = frame % COLS, r = Math.floor(frame / COLS);
+      bear.style.backgroundPosition = (c * 100 / (COLS - 1)) + "% " + (r * 100 / (ROWS - 1)) + "%";
+      frame = (frame + 1) % FRAMES;
+    }
+    function play() { if (bear && !timer) timer = setInterval(step, 100); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
     if (thanks && "IntersectionObserver" in window) {
-      var tio = new IntersectionObserver(function (entries) {
+      new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) { thanks.classList.add("is-visible"); tio.disconnect(); }
+          if (entry.isIntersecting) { thanks.classList.add("is-visible"); play(); } else { stop(); }
         });
-      }, { threshold: 0.3 });
-      tio.observe(thanks);
+      }, { threshold: 0.1 }).observe(thanks);
     } else if (thanks) {
-      thanks.classList.add("is-visible");
+      thanks.classList.add("is-visible"); play();
     }
 
     /* ---- Theme toggle ---- */
