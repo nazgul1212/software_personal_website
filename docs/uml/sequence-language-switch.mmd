@@ -1,0 +1,26 @@
+%% Sequence diagram: visitor switches language (FR-08, FR-09)
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (page.html)
+    participant I as i18n.js
+    participant D as i18n/<lang>.js dictionary
+    participant S as localStorage
+
+    V->>B: Opens any page
+    B->>I: DOMContentLoaded → init()
+    I->>S: getItem("lang")
+    alt saved language exists
+        S-->>I: "kk"
+    else none saved
+        I->>I: detect navigator.language (fallback "en")
+    end
+    I->>D: lookup dictionary for lang
+    D-->>I: key → text map
+    I->>B: replace every [data-i18n] text, <title>, meta description, <html lang>
+    V->>B: Clicks "РУС" in language selector
+    B->>I: setLang("ru")
+    I->>S: setItem("lang", "ru")
+    I->>D: lookup "ru"
+    I->>B: re-render texts, update aria-pressed on buttons
+    V->>B: Navigates to Projects
+    B->>I: init() reads "ru" from storage → page rendered in Russian

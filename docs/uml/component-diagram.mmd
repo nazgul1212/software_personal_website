@@ -1,0 +1,33 @@
+%% Component diagram: static site architecture
+flowchart LR
+    subgraph Pages["HTML pages (structure)"]
+        H[index.html]
+        E[education.html]
+        A[activities.html]
+        P[projects.html]
+        C[contact.html]
+        N[404.html]
+    end
+    subgraph Assets["assets/"]
+        CSS[css/style.css<br/>theme variables, layout]
+        MAIN[js/main.js<br/>nav menu, theme toggle, reveal animations]
+        I18N[js/i18n.js<br/>language engine]
+        IMG[img/*<br/>owner-made images]
+    end
+    subgraph Dict["i18n/ (content)"]
+        EN[en.js]
+        KK[kk.js]
+        RU[ru.js]
+        TR[tr.js]
+    end
+    LS[(localStorage<br/>lang, theme)]
+    HOST[[InfinityFree static hosting<br/>HTTPS + .htaccess]]
+
+    Pages --> CSS
+    Pages --> MAIN
+    Pages --> I18N
+    Pages --> IMG
+    I18N --> EN & KK & RU & TR
+    I18N <--> LS
+    MAIN <--> LS
+    HOST --> Pages
