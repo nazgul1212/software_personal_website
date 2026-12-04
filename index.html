@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home.title">Home · Naz</title>
+  <meta name="description" data-i18n-attr="content:meta.home.description" content="Personal website — home">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-i18n="site.name">Naz</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:a11y.menu" aria-label="Menu">
+        <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" data-i18n-attr="aria-label:a11y.mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home" aria-current="page">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" data-i18n-attr="aria-label:a11y.language" aria-label="Language">
+            <button type="button" data-lang="kk" lang="kk">ҚАЗ</button>
+            <button type="button" data-lang="ru" lang="ru">РУС</button>
+            <button type="button" data-lang="en" lang="en">ENG</button>
+            <button type="button" data-lang="tr" lang="tr">TÜR</button>
+          </div>
+          <button type="button" class="theme-toggle" data-i18n-attr="aria-label:a11y.theme" aria-label="Toggle dark mode">☾</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="home.greeting">Hello, I'm</p>
+        <h1 data-i18n="site.name">Naz</h1>
+        <p class="lead" data-i18n="home.intro">TODO: short introduction.</p>
+        <p class="hero-actions">
+          <a class="btn" href="education.html" data-i18n="home.ctaEducation">My education</a>
+          <a class="btn btn-ghost" href="projects.html" data-i18n="home.ctaProjects">My projects</a>
+        </p>
+      </div>
+    </section>
+    <section class="container section" aria-labelledby="home-quick">
+      <h2 id="home-quick" data-i18n="home.quickTitle">At a glance</h2>
+      <div class="cards">
+        <a class="card" href="education.html"><h3 data-i18n="nav.education">Education</h3><p data-i18n="home.quickEducation">TODO</p></a>
+        <a class="card" href="activities.html"><h3 data-i18n="nav.activities">Activities</h3><p data-i18n="home.quickActivities">TODO</p></a>
+        <a class="card" href="projects.html"><h3 data-i18n="nav.projects">Projects</h3><p data-i18n="home.quickProjects">TODO</p></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 <span data-i18n="site.name">Naz</span> · <a href="contact.html#privacy" data-i18n="footer.privacy">Privacy statement</a></p>
+    </div>
+  </footer>
+  <script src="i18n/en.js"></script>
+  <script src="i18n/kk.js"></script>
+  <script src="i18n/ru.js"></script>
+  <script src="i18n/tr.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
