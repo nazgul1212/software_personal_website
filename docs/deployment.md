@@ -2,7 +2,7 @@
 
 ## Host
 - Provider: InfinityFree (free plan, no payment)
-- Subdomain: _to be filled_ (e.g. `nazgul.free.nf`)
+- Subdomain: `nazgul-khurshitova.free.nf` (created 04.12.2026)
 - HTTPS: automatic shared certificate on direct free subdomains (InfinityFree,
   May 2025). Use the non-`www` address.
 
@@ -36,6 +36,6 @@ zip -r release.zip index.html education.html activities.html projects.html \
 ## Launch record
 | Item | Value |
 |---|---|
-| Public URL | _tbd_ |
+| Public URL | https://nazgul-khurshitova.free.nf/ |
 | Final commit | _tbd_ |
 | Launch date | _tbd_ |
