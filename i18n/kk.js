@@ -92,5 +92,7 @@ I18N.register("kk", {
   "act.lang.en": "Ағылшын тілі",
   "act.lang.ru": "Орыс тілі",
   "act.lang.es": "Испан тілі",
-  "act.lang.learning": "үйреніп жүрмін"
+  "act.lang.learning": "үйреніп жүрмін",
+  "act.bookLabel": "Сүйікті кітабым",
+  "act.bookNote": "Түпнұсқада оқыған сүйікті түрік романым."
 });

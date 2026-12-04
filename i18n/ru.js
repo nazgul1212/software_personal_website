@@ -92,5 +92,7 @@ I18N.register("ru", {
   "act.lang.en": "Английский",
   "act.lang.ru": "Русский",
   "act.lang.es": "Испанский",
-  "act.lang.learning": "изучаю"
+  "act.lang.learning": "изучаю",
+  "act.bookLabel": "Любимая книга",
+  "act.bookNote": "Мой любимый турецкий роман, прочитанный в оригинале."
 });

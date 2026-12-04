@@ -92,5 +92,7 @@ I18N.register("en", {
   "act.lang.en": "English",
   "act.lang.ru": "Russian",
   "act.lang.es": "Spanish",
-  "act.lang.learning": "learning"
+  "act.lang.learning": "learning",
+  "act.bookLabel": "Favorite book",
+  "act.bookNote": "My favorite Turkish novel, read in the original."
 });

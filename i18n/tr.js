@@ -92,5 +92,7 @@ I18N.register("tr", {
   "act.lang.en": "İngilizce",
   "act.lang.ru": "Rusça",
   "act.lang.es": "İspanyolca",
-  "act.lang.learning": "öğreniyorum"
+  "act.lang.learning": "öğreniyorum",
+  "act.bookLabel": "En sevdiğim kitap",
+  "act.bookNote": "Orijinal dilinde okuduğum en sevdiğim Türk romanı."
 });
