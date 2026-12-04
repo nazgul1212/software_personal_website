@@ -275,7 +275,7 @@ a.card:hover, .card:hover {
   border-color: var(--accent);
   box-shadow: 0 8px 24px rgb(0 0 0 / .06);
 }
-.card h3 { color: var(--accent); }
+.card h3, .card .card-title { color: var(--accent); font-size: 1.15rem; margin-top: 0; }
 .card p:last-child { margin-bottom: 0; }
 
 .tags { display: flex; flex-wrap: wrap; gap: var(--space-1); list-style: none; padding: 0; margin: var(--space-2) 0; }
