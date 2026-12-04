@@ -45,7 +45,7 @@
     }
 
     /* ---- Thanks bear: fade the text in when the footer scrolls into view.
-       The bear is an animated WebP, so no autoplay rules apply; users who
+       The bear is an animated PNG (APNG), so no autoplay rules apply; users who
        prefer reduced motion get a still PNG through <picture>. ---- */
     var thanks = document.querySelector(".thanks");
     if (thanks && "IntersectionObserver" in window) {

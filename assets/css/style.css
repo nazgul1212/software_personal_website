@@ -351,6 +351,7 @@ a.card:hover, .card:hover {
   display: block;
   width: 110px;
   height: auto;
+  border: 0;
 }
 .thanks-text {
   font-family: var(--font-serif);
