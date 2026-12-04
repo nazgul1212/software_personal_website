@@ -353,6 +353,30 @@ a.card:hover, .card:hover {
   /* 70-frame sprite sheet (10 x 7); main.js steps through the frames */
   background: url("../img/thanks-bear-sprite.png") 0 0 / 1000% 700% no-repeat;
 }
+.thanks-stage { position: relative; }
+.thanks-sound {
+  position: absolute;
+  right: -10px;
+  bottom: 4px;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface, var(--bg));
+  color: var(--accent);
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .12);
+}
+.thanks-sound:hover { background: var(--accent); color: #fff; }
+.thanks-sound:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.thanks-sound[hidden] { display: none; }
+.thanks-sound .icon-on, .thanks-sound[aria-pressed="true"] .icon-off { display: none; }
+.thanks-sound[aria-pressed="true"] .icon-on { display: block; }
+.thanks-sound.nudge { animation: nudge 1.2s ease-in-out 3; }
+@keyframes nudge { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
 .thanks-text {
   font-family: var(--font-serif);
   font-size: 1.1rem;

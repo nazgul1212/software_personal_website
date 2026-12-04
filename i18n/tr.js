@@ -96,5 +96,6 @@ I18N.register("tr", {
   "act.bookLabel": "En sevdiğim kitap",
   "act.bookNote": "Orijinal dilinde okuduğum en sevdiğim Türk romanı.",
   "thanks.text": "Ziyaret ettiğiniz için teşekkürler!",
-  "thanks.alt": "Mutlu bir şekilde dans eden animasyonlu ayı"
+  "thanks.alt": "Mutlu bir şekilde dans eden animasyonlu ayı",
+  "thanks.sound": "Ayıcığın şarkısını çal"
 });

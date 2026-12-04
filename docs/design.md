@@ -115,4 +115,5 @@ no server-side storage.
 | Inline SVG icons (written by hand) | own work | MIT (this repo) |
 | Portrait photo `assets/img/nazgul.jpg` | owner's own photo; cropped, EXIF/GPS stripped | all rights reserved |
 | Bear animation `assets/img/thanks-bear-sprite.png` (70-frame sprite sheet) | TikTok clip saved by the owner (creator handle: _to be added_); original text and white background removed frame by frame, packed into a transparent sprite sheet (~350 KB) stepped by main.js, because Safari pauses videos and animated images when macOS Reduce Motion is on | Not licensed to us — used as a small non-commercial decorative element with attribution; **copyright risk noted in docs/privacy.md**, replace with own animation if the creator objects |
+| Bear song `assets/audio/thanks-bear.mp3` | TikTok sound "lil burger – original sound", saved by the owner; re-encoded mono 64 kbps (~250 KB), metadata stripped | Not licensed to us — decorative, non-commercial, plays only in the footer with an on/off button; **copyright risk noted in docs/privacy.md**, remove if the rights holder objects |
 _Any further reused asset must be added here before it is committed._

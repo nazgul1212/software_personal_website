@@ -44,28 +44,72 @@
       targets.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
     }
 
-    /* ---- Thanks bear: a 70-frame sprite sheet stepped by script at 10 fps.
-       A sprite is used instead of a video or animated image because Safari
-       pauses those when macOS "Reduce motion" is on, and the owner wants the
-       bear to keep moving. It only runs while the footer is on screen. ---- */
+    /* ---- Thanks bear + song ----
+       The bear is a 70-frame sprite sheet stepped by script (Safari pauses
+       videos and animated images when macOS "Reduce motion" is on, and the
+       owner wants it to keep moving). The song starts when the footer scrolls
+       into view if the browser allows it; browsers block sound until the
+       visitor has tapped or clicked, so then the first tap starts it, and the
+       speaker button turns it on or off. While the song plays, the frame is
+       taken from the song's clock so the dance stays in sync. */
     var thanks = document.querySelector(".thanks");
     var bear = thanks && thanks.querySelector(".thanks-bear");
-    var COLS = 10, ROWS = 7, FRAMES = 70, frame = 0, timer = null;
-    function step() {
+    var soundBtn = thanks && thanks.querySelector(".thanks-sound");
+    var COLS = 10, ROWS = 7, FRAMES = 70;
+    var BEAT = 0.804, BEAT_OFFSET = 0.21, LOOP = 8 * BEAT; /* 8 beats = one dance loop */
+    var audio = null, visible = false, muted = false, rafId = null, startedAt = 0;
+    function show(frame) {
       var c = frame % COLS, r = Math.floor(frame / COLS);
       bear.style.backgroundPosition = (c * 100 / (COLS - 1)) + "% " + (r * 100 / (ROWS - 1)) + "%";
-      frame = (frame + 1) % FRAMES;
     }
-    function play() { if (bear && !timer) timer = setInterval(step, 100); }
-    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function tick(now) {
+      var t = (audio && !audio.paused) ? audio.currentTime - BEAT_OFFSET : (now - startedAt) / 1000;
+      var pos = ((t % LOOP) + LOOP) % LOOP;
+      show(Math.floor(pos / LOOP * FRAMES) % FRAMES);
+      rafId = requestAnimationFrame(tick);
+    }
+    function animate(on) {
+      if (on && rafId === null) { startedAt = performance.now(); rafId = requestAnimationFrame(tick); }
+      if (!on && rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+    }
+    function setPressed(on) { if (soundBtn) soundBtn.setAttribute("aria-pressed", on ? "true" : "false"); }
+    function playSong() {
+      if (!audio) { audio = new Audio("assets/audio/thanks-bear.mp3"); audio.loop = true; audio.preload = "auto"; }
+      var p = audio.play();
+      setPressed(true);
+      if (p && p.catch) p.catch(function () { setPressed(false); if (soundBtn) soundBtn.classList.add("nudge"); });
+    }
+    function pauseSong() { if (audio) audio.pause(); setPressed(false); }
+    /* the first tap or key press anywhere unlocks sound while the bear is on screen */
+    function unlock(e) {
+      if (soundBtn && soundBtn.contains(e.target)) return;
+      if (visible && !muted && (!audio || audio.paused)) playSong();
+    }
+    if (soundBtn) {
+      soundBtn.hidden = false;
+      soundBtn.addEventListener("click", function () {
+        soundBtn.classList.remove("nudge");
+        if (audio && !audio.paused) { muted = true; pauseSong(); } else { muted = false; playSong(); }
+      });
+      document.addEventListener("pointerdown", unlock);
+      document.addEventListener("keydown", unlock);
+    }
     if (thanks && "IntersectionObserver" in window) {
       new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) { thanks.classList.add("is-visible"); play(); } else { stop(); }
+          visible = entry.isIntersecting;
+          if (visible) {
+            thanks.classList.add("is-visible");
+            animate(true);
+            if (soundBtn && !muted) playSong();
+          } else {
+            animate(false);
+            if (audio) audio.pause();
+          }
         });
-      }, { threshold: 0.1 }).observe(thanks);
+      }, { threshold: 0.3 }).observe(thanks);
     } else if (thanks) {
-      thanks.classList.add("is-visible"); play();
+      thanks.classList.add("is-visible"); animate(true);
     }
 
     /* ---- Theme toggle ---- */
