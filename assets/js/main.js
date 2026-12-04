@@ -7,6 +7,7 @@
 
   /* ---- Theme: apply as early as possible to avoid a flash ---- */
   var root = document.documentElement;
+  root.classList.add("js");
   var stored = safeGet("theme");
   var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
   if (stored === "dark" || (!stored && prefersDark)) root.setAttribute("data-theme", "dark");
@@ -27,6 +28,20 @@
           toggle.focus();
         }
       });
+    }
+
+    /* ---- Scroll reveal: cards, timeline items and section headings ---- */
+    var targets = document.querySelectorAll(".card, .timeline-item, .section > h2");
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      targets.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
     }
 
     /* ---- Theme toggle ---- */
