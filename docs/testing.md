@@ -58,7 +58,7 @@ Run on 05.12.2026 in the Claude desktop app's built-in browser (Chromium) and by
 | D5 | Contact at 375 px: no horizontal scroll | ✅ Pass |
 | D6 | Photo, bear sprite and song served with correct types (`image/jpeg`, `image/png`, `audio/mpeg`) | ✅ Pass |
 | D7 | Bear dances and song plays in Safari (owner, macOS, Reduce motion on) | ✅ Pass (owner confirmed 04.12) |
-| D8 | Favicon and CR-02…CR-04 changes live | ⏳ Pending: needs the next upload (release v8) |
+| D8 | Release v8 live: all 5 pages load the new files (`?v=7`), favicon 200, updated privacy text, `main.js` with CR-04, no console errors | ✅ Pass (05.12, after uploading the 12 changed files) |
 
 Note: the built-in browser first showed an old cached copy (NK monogram). The
 `?v=` version tags on CSS/JS were added for this reason; after a fresh load the
