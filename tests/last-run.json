@@ -1,0 +1,114 @@
+[
+  {
+    "id": "T01",
+    "ac": "AC-01",
+    "name": "Education shows KBTU, major and previous school",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T02",
+    "ac": "AC-02",
+    "name": "ҚАЗ switches every text, <html lang> and <title> on all 5 pages",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T03",
+    "ac": "AC-03",
+    "name": "Chosen language (tr) persists to another page and after reload",
+    "ok": true,
+    "detail": "tr,tr"
+  },
+  {
+    "id": "T04",
+    "ac": "AC-04",
+    "name": "375 px wide: no horizontal scroll (5 pages x 4 languages), menu opens and closes with Escape",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T05",
+    "ac": "AC-05",
+    "name": "Each project card has a title, description and technology tags; external links use noopener",
+    "ok": true,
+    "detail": "2 cards"
+  },
+  {
+    "id": "T06",
+    "ac": "AC-06",
+    "name": "Contact has e-mail, GitHub (noopener) and a privacy statement",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T07",
+    "ac": "AC-07",
+    "name": "First Tab focuses 'Skip to content'; next 14 focusable elements show a focus outline",
+    "ok": true,
+    "detail": "first=skip-link missing=[]"
+  },
+  {
+    "id": "T08",
+    "ac": "AC-08",
+    "name": "Every <img> has translated alt text; decorative bear is aria-hidden",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T09",
+    "ac": "AC-09",
+    "name": "Dark theme applies on another page and after reload",
+    "ok": true,
+    "detail": "dark rgb(22, 19, 20)"
+  },
+  {
+    "id": "T10",
+    "ac": "AC-10",
+    "name": "404 page has a link back to Home and absolute asset paths",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T11",
+    "ac": "NFR i18n",
+    "name": "All 96 keys used in HTML exist in en/kk/ru/tr and dictionaries match",
+    "ok": true,
+    "detail": "{}"
+  },
+  {
+    "id": "T12",
+    "ac": "NFR quality",
+    "name": "No console errors on 6 pages x 4 languages",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T13",
+    "ac": "NFR a11y",
+    "name": "axe-core: 0 violations on 6 pages, light and dark",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "T14",
+    "ac": "FR footer",
+    "name": "Bear moves with Reduce motion on; shown frame matches the song clock (±1 frame)",
+    "ok": true,
+    "detail": "distinct frames=3 drift=0"
+  },
+  {
+    "id": "T15",
+    "ac": "Privacy",
+    "name": "No student ID, phone number or personal Gmail in published pages",
+    "ok": true,
+    "detail": "[]"
+  },
+  {
+    "id": "T16",
+    "ac": "NFR performance",
+    "name": "Home page incl. footer bear and song loads under 1.5 MB",
+    "ok": true,
+    "detail": "656 KB"
+  }
+]
