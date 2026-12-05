@@ -95,6 +95,11 @@
       document.addEventListener("pointerdown", unlock);
       document.addEventListener("keydown", unlock);
     }
+    /* stop the song and the frame loop when the tab is hidden */
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) { animate(false); if (audio) audio.pause(); }
+      else if (visible) { animate(true); if (!muted && audio && audio.currentTime > 0 && !audio.ended) playSong(); }
+    });
     if (thanks && "IntersectionObserver" in window) {
       new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
