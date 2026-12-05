@@ -23,7 +23,7 @@ checked by a person. Screenshots of the conversation go in 03_AI_Evidence.pdf.
 | 6 | 04.12 | Testing | Found dictionaries loading before engine (pages stayed English) and a heading-order a11y error; fixed | Fixes are separate commits |
 | 7 | 04.12 | Free domain and hosting | Steps for InfinityFree, `.htaccess`, deployment guide, release zip | Owner created the account and subdomain and uploaded the files |
 | 8 | 04.12 | Owner's updates: languages, favourite book, "currently learning", photo instead of NK | Implemented in 4 languages; photo cropped and metadata removed | Owner supplied photo and facts |
-| 9 | 04.12 | "Thanks for visiting" bear animation at the end | Removed text and background from the owner's TikTok clip, built footer animation; fixed Safari problems in 4 rounds | Owner tested each round in Safari and gave feedback ("doesn't look good", "not animated", "remove background") |
+| 9 | 04.12 | "Thanks for visiting" bear animation at the end | Removed text and background from a short video a friend made for the owner, built footer animation; fixed Safari problems in 4 rounds | Owner tested each round in Safari and gave feedback ("doesn't look good", "not animated", "remove background") |
 | 10 | 04.12 | Add the song, synced with the bear; then 9 s and a bigger footer | Song plays when the footer is visible, synced by beat analysis (the AI cannot hear audio, so the owner checked the timing by ear) | Owner approved ("very nice") |
 | 11 | 05.12 | Privacy and risk assessment | docs/privacy.md | Pending owner review |
 | 12 | 05.12 | Agentic code review | 5 suggestions: 3 accepted, 1 corrected, 1 rejected (docs/code-review.md), 4 fix commits | CR-05 rejected because of the owner's explicit request |
@@ -38,6 +38,6 @@ checked by a person. Screenshots of the conversation go in 03_AI_Evidence.pdf.
 ## 4. Open items for the owner
 - [ ] Confirm what each project actually does (one sentence each) and what PP1/PP2 covered.
 - [ ] Confirm or remove the school sentence (section 3).
-- [ ] Add the TikTok creator's @username for credit.
+- [x] Bear video source confirmed: made by a friend for the owner (05.12). Song remains a TikTok sound (risk R5).
 - [ ] Re-upload the site after these content changes (deployment changes are not automatic).
 - [ ] Run the user test with one other person (docs/testing.md §5) and write the reflection.

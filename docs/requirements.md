@@ -100,3 +100,5 @@
 |---|---|
 | Planning (04.12) | Added Turkish as a fourth language (owner request). Chose minimal academic style with burgundy accent and 5 separate pages. |
 | _CP-01 … CP-05_ | _to be filled after each teacher checkpoint_ |
+| 04.12 (owner change request) | Footer animation and song added on request; NFR-06 page budget raised from 500 KB to 1.5 MB for the Home page with footer assets (measured 656 KB, test T16). Without the footer assets each page is under 150 KB. |
+| 05.12 (code review) | Privacy statement updated for the host's logs and cookie (CR-02). |

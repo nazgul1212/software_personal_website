@@ -26,7 +26,7 @@ forks after deletion.
 | C13 | Phone number, home address, date of birth | — | **Excluded** | Enables contact/location by strangers |
 | C14 | Grades, GPA, transcripts, certificates, passport/visa scans | — | **Excluded** | Sensitive; not needed for the assignment |
 | C15 | Personal Gmail address | — | Not on the site | **Note:** visible in the public git history as the author e-mail of some commits (see R6) |
-| C16 | Bear animation and song (TikTok) | footer | Published | Third-party content, see R5 |
+| C16 | Bear animation (made by a friend, with permission) and song (TikTok sound) | footer | Published | See R5 |
 
 ## 2. Data processed about visitors
 
@@ -44,7 +44,7 @@ Likelihood and impact: L = low, M = medium, H = high.
 | R2 | Photo reveals location via metadata | L | M | EXIF/GPS stripped; checked with Pillow on 05.12.2026: no EXIF or GPS tags in the file | Low |
 | R3 | Spam or phishing to the published e-mail | M | L | University address with spam filtering; no personal address | Accepted |
 | R4 | Secrets committed to the public repo (hosting password, FTP details) | L | H | No credentials in the repo; `.gitignore`; hosting login is done by the owner only | Low |
-| R5 | Copyright: TikTok bear clip and "lil burger – original sound" used without a licence | M | M | Non-commercial student page, small decorative use, creator credit to be added, song is 9 s and only plays in the footer with an off button. Will be removed at once if the rights holder objects, or replaced with an own animation | Medium, accepted by owner |
+| R5 | Copyright: the song "lil burger – original sound" is a TikTok sound used without a licence; the bear video was made by a friend and is used with permission | L | M | Non-commercial student page; song cut to 9 s, plays only in the footer and has an off button; will be removed at once if the rights holder objects | Low–medium, accepted by owner |
 | R6 | Personal Gmail visible as commit author e-mail on GitHub | M | L | Owner may enable GitHub "Keep my email address private" for future commits; past commits cannot be changed without rewriting history, which the assignment forbids | Accepted |
 | R7 | Free host goes down or deletes inactive account | M | M | Source and release zip kept in GitHub; can be redeployed to any static host | Low |
 | R8 | Content becomes outdated (e.g. "currently learning") | M | L | Update with each semester; change log in docs/requirements.md | Low |
