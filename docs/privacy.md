@@ -32,7 +32,7 @@ forks after deletion.
 
 - The site has no forms, analytics, trackers, ads or third-party scripts and loads no fonts or files from other domains.
 - The browser stores two `localStorage` values on the visitor's own device: `lang` and `theme`. They are never sent anywhere.
-- **Hosting:** InfinityFree keeps standard server logs (IP address, time, URL) and may show a browser security check that sets a cookie. This is outside the site's code; the privacy statement on the Contact page names it (see the code review, item CR-02).
+- **Hosting:** InfinityFree keeps standard server logs (IP address, time, URL) and may show a browser security check that sets a cookie. This is outside the site's code; since CR-02 the privacy statement on the Contact page says so.
 
 ## 3. Risk assessment
 

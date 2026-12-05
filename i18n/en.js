@@ -56,7 +56,7 @@ I18N.register("en", {
   "nf.back": "Back to Home",
   "nf.text": "This page does not exist. Let's go back home.",
   "nf.title": "404 — page not found",
-  "privacy.text": "This website does not use cookies, analytics or trackers, and it does not collect any data from visitors. Your browser only stores your chosen language and theme locally. I publish only information I am comfortable sharing: no phone number, home address, grades, ID numbers or documents.",
+  "privacy.text": "This website does not use cookies, analytics or trackers, and it does not collect any data from visitors. Your browser only stores your chosen language and theme locally. The free hosting provider (InfinityFree) keeps standard server logs and may show a short security check that sets its own cookie. I publish only information I am comfortable sharing: no phone number, home address, grades, ID numbers or documents.",
   "privacy.title": "Privacy statement",
   "proj.p1.text": "An object-oriented university management system modelled on KBTU: students, teachers, courses and registration, written in Java.",
   "proj.p1.title": "KBTU University System",

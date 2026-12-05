@@ -56,7 +56,7 @@ I18N.register("tr", {
   "nf.back": "Ana sayfaya dön",
   "nf.text": "Bu sayfa mevcut değil. Ana sayfaya dönelim.",
   "nf.title": "404 — sayfa bulunamadı",
-  "privacy.text": "Bu web sitesi çerez, analiz aracı veya izleyici kullanmaz ve ziyaretçilerden hiçbir veri toplamaz. Tarayıcınız yalnızca seçtiğiniz dili ve temayı yerel olarak saklar. Yalnızca paylaşmaktan rahatsızlık duymadığım bilgileri yayınlıyorum: telefon numarası, ev adresi, notlar, kimlik numaraları veya belgeler yok.",
+  "privacy.text": "Bu web sitesi çerez, analiz aracı veya izleyici kullanmaz ve ziyaretçilerden hiçbir veri toplamaz. Tarayıcınız yalnızca seçtiğiniz dili ve temayı yerel olarak saklar. Ücretsiz barındırma sağlayıcısı (InfinityFree) standart sunucu kayıtları tutar ve kendi çerezini ayarlayan kısa bir güvenlik kontrolü gösterebilir. Yalnızca paylaşmaktan rahatsızlık duymadığım bilgileri yayınlıyorum: telefon numarası, ev adresi, notlar, kimlik numaraları veya belgeler yok.",
   "privacy.title": "Gizlilik bildirimi",
   "proj.p1.text": "KBTU örnek alınarak hazırlanmış nesne yönelimli bir üniversite yönetim sistemi: öğrenciler, öğretmenler, dersler ve kayıt. Java ile yazıldı.",
   "proj.p1.title": "KBTU Üniversite Sistemi",
